@@ -13,4 +13,4 @@ Feel yourself free to follow our project's progress!
 ##[Project idea presentation] (https://docs.google.com/presentation/d/10SVjsBSJqLcteaT_UFGRhWnYWgArdbZnHf_9uFjStQY/edit?usp=sharing) <br>
 ##[Project Document](https://docs.google.com/document/d/1xClzFLZQeW8bpMRUVtnPlGq-1xof8Bi6bHgSe9aacAI/edit?usp=sharing)<br>
 ##[Team members](https://github.com/ran632/SSM/wiki/Team)<br>
-##[Inception](https://github.com/ran632/SSM/wiki/Inception)
+##[Development](https://github.com/ran632/SSM/wiki/Development)
