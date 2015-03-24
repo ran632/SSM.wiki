@@ -6,11 +6,11 @@
 |Tal Biton| | |
 
 ## Costumer
-Cisco systems israel ltd.
-Jerusalem branch
-Control room
+Cisco systems israel ltd.<br>
+Jerusalem branch<br>
+Control room <br>
 
-# Communication
+## Communication
 - email
 - gitter chat room
 - what'sup group
