@@ -10,7 +10,7 @@ Cisco systems israel ltd.<br>
 Jerusalem branch<br>
 Control room <br>
 
-## Communication
+## Communication (among us)
 - email
 - gitter chat room
 - what'sup group
