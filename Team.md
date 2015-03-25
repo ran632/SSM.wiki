@@ -2,7 +2,7 @@
 |------|-------|-------------|
 |Ran Galili|ran632@gmail.com|[ran632](https://github.com/ran632)|
 |Elad Zada| | |
-|ShaharMedina| Beat0525663056@gmail.com |[Shahar Medina](https://github.com/ShaharMedina) |
+|ShaharMedina| Beat0525663056@gmail.com |[ShaharMedina](https://github.com/ShaharMedina) |
 |Tal Biton| | |
 
 ## Costumer
