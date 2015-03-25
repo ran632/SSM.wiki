@@ -1,7 +1,6 @@
 ## Programming Languages
 
 * Python
-* SQL
 * Google Database
 * JavaScript
 * Csharp (optional)
