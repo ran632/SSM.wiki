@@ -3,7 +3,7 @@
 |Ran Galili|ran632@gmail.com|[ran632](https://github.com/ran632)|
 |Elad Zada| | |
 |ShaharMedina| Beat0525663056@gmail.com |[ShaharMedina](https://github.com/ShaharMedina) |
-|Tal Biton| | |
+|Tal Biton|tb_bit@walla.com |[tal1988](https://github.com/tal1988) |
 
 ## Costumer
 Cisco systems israel ltd.<br>
