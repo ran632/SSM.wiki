@@ -1,7 +1,7 @@
 | Name | eMail | github User |
 |------|-------|-------------|
 |Ran Galili|ran632@gmail.com|[ran632](https://github.com/ran632)|
-|Elad Zada|eladzada1988@gmail.com|[elad-da](https://github.com/elad-da)) |
+|Elad Zada|eladzada1988@gmail.com|[elad-da](https://github.com/elad-da) |
 |ShaharMedina| Beat0525663056@gmail.com |[ShaharMedina](https://github.com/ShaharMedina) |
 |Tal Biton|tb_bit@walla.com |[tal1988](https://github.com/tal1988) |
 
