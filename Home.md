@@ -15,3 +15,4 @@ Feel yourself free to follow our project's progress!
 ##[Team members](https://github.com/ran632/SSM/wiki/Team)<br>
 ##[Development](https://github.com/ran632/SSM/wiki/Development)
 ##[Inception](https://github.com/ran632/SSM/wiki/Inception)
+##[SRS](https://drive.google.com/file/d/0B9iOC99jKi1cdGFPYnZMUnVjem8/view)
