@@ -1,9 +1,14 @@
 ## How to...??
 
+### General
++ Enter our SSM Website
++ Registeration 
+
 ### Employee
 + log in
 + Submit shifts schedule for upcoming weeks
 + Exchange shifts request
++ View history
 
 ### Admin
 + log in
