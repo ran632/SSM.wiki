@@ -19,6 +19,8 @@ control, bug tracking, deployment process, etc.
 [User Manual](https://github.com/ran632/SSM/wiki/User-Manual)
 <br>
 [Developer Manual](https://github.com/ran632/SSM/wiki/Developers-Manual)
+<br>
+[Mission Tracking - Huboard](https://huboard.com/ran632/SSM#/milestones)
 
 ## Bug Report
 
