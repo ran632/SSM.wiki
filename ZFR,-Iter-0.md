@@ -6,9 +6,7 @@ control, bug tracking, deployment process, etc.
 
 ## Product Backlog
 
-[Product Backlog]()
-<br>
-[Gissues Board]()
+[Product Backlog](https://github.com/ran632/SSM/issues)
 
 ## Milestones 
 [Milestones]()
@@ -24,4 +22,4 @@ control, bug tracking, deployment process, etc.
 
 ## Bug Report
 
-[Bug Report - issues]()
+[Bug Report - issues](https://github.com/ran632/SSM/issues)
