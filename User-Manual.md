@@ -1,11 +1,11 @@
-### How to...??
+## How to...??
 
-## Employee
+### Employee
 + log in
 + Submit shifts schedule for upcoming weeks
 + Exchange shifts request
 
-## Admin
+### Admin
 + log in
 + Submit shifts on the behalf of someone
 + Set the schedule for the upcoming week
