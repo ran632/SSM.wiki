@@ -11,6 +11,6 @@ Jerusalem branch<br>
 Control room <br>
 
 ## Communication (among us)
-- Email
-- [Gitter chat room](https://gitter.im/ran632/SSM?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
-- WhatsApp group
++ Email - <ssmshift@gmail.com>
++ [Gitter chat room](https://gitter.im/ran632/SSM?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
++ WhatsApp group
