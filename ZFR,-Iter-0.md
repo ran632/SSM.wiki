@@ -10,6 +10,8 @@ control, bug tracking, deployment process, etc.
 <br>
 [Gissues Board]()
 
+## Milestones 
+[Milestones]()
 
 ## Version Control 
 [Source Code]()
