@@ -11,6 +11,6 @@ Jerusalem branch<br>
 Control room <br>
 
 ## Communication (among us)
-- email
-- gitter chat room
-- what'sup group
+- Email
+- [Gitter chat room]()
+- WhatsApp group
