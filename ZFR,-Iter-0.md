@@ -16,6 +16,6 @@ control, bug tracking, deployment process, etc.
 
 ## Product Documentation
 
-[User Manual]()
+[User Manual](https://github.com/ran632/SSM/wiki/User-Manual)
 <br>
 [Developer Guide]()
