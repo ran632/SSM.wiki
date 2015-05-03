@@ -1,4 +1,2 @@
 ### Where To Find Our Code:
-lkdkpdfdpfkdpkspkf
-sskpvkfspgvkspkfs
-sSlgvpsfkfsppfsk
+<br> You can reach to are code in the code page. 
