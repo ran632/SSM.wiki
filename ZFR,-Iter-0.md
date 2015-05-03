@@ -24,6 +24,6 @@ control, bug tracking, deployment process, etc.
 
 If you encounter a bug please let us know in one of the following ways:
 
-+[GitHub issues](https://github.com/ran632/SSM/issues)
++ [GitHub issues](https://github.com/ran632/SSM/issues)
 <br>
-+SSM Email - <ssmshift@gmail.com>
++ SSM Email - <ssmshift@gmail.com>
