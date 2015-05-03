@@ -29,6 +29,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 The views and conclusions contained in the software and documentation are those
 of the authors and should not be interpreted as representing official policies,
 either expressed or implied, of the FreeBSD Project.
+
 ### Libraries & Development process:
 Soon...
 
@@ -38,10 +39,10 @@ Soon...
 - Execute - [Python](https://www.python.org)
 
 ### Testing:
-soon..
+Soon...
 
 ### Version:
-soon..
+Soon...
 
 ### Bugs:
-You can find it on the [issues] (https://github.com/ran632/SSM/issues) page.
+Informed us on the [issues] (https://github.com/ran632/SSM/issues) page.
