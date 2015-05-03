@@ -40,3 +40,7 @@ If you encounter a bug please let us know in one of the following ways:
 **Q**: How to register?
 <br>
 **A**: Registeration is performed by Admin
+
+**Q**: If the employee has already sent his constraints and want to change?
+<br>
+**A**: No problem, the employee can ask replacement but need the approval of one of the employees
