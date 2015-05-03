@@ -22,4 +22,6 @@ control, bug tracking, deployment process, etc.
 
 ## Bug Report
 
-[Bug Report - issues](https://github.com/ran632/SSM/issues)
+If you encounter a bug please let us know in one of the following ways:
+
+[Github issues](https://github.com/ran632/SSM/issues)
