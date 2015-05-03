@@ -33,9 +33,9 @@ either expressed or implied, of the FreeBSD Project.
 <br> Soon...
 
 ### Compilation:
-<br> - Development Environment - [Google App Engine](https://cloud.google.com/appengine/?gclid=CjwKEAjwjpeqBRCDiKqliK2aiicSJAAgKD2Fw3F6JypAL6vRU3mM5DzK8VxehqxKk60L-NQ2ERfLjhoCR8Hw_wcB)
+- Development Environment - [Google App Engine](https://cloud.google.com/appengine/?gclid=CjwKEAjwjpeqBRCDiKqliK2aiicSJAAgKD2Fw3F6JypAL6vRU3mM5DzK8VxehqxKk60L-NQ2ERfLjhoCR8Hw_wcB)
 
-<br> - Execute - [Python](https://www.python.org)
+- Execute - [Python](https://www.python.org)
 
 ### Testing:
 <br>soon..
