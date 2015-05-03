@@ -9,7 +9,7 @@ control, bug tracking, deployment process, etc.
 [Product Backlog](https://github.com/ran632/SSM/issues)
 
 ## Milestones 
-[Milestones]()
+[Milestones](https://github.com/ran632/SSM/milestones)
 
 ## Version Control 
 [Source Code]()
