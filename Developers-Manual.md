@@ -38,10 +38,10 @@ either expressed or implied, of the FreeBSD Project.
 - Execute - [Python](https://www.python.org)
 
 ### Testing:
-<br>soon..
-
+soon..
 
 ### Version:
-<br>soon..
+soon..
+
 ### Bugs:
-<br>You can find it on the issues page.
+You can find it on the [issues] (https://github.com/ran632/SSM/issues) page.
