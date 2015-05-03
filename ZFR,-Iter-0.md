@@ -21,3 +21,7 @@ control, bug tracking, deployment process, etc.
 [User Manual](https://github.com/ran632/SSM/wiki/User-Manual)
 <br>
 [Developer Guide]()
+
+## Bug Report
+
+[Bug Report - issues]()
