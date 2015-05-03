@@ -37,6 +37,6 @@ If you encounter a bug please let us know in one of the following ways:
 
 ## FAQ
 
-**Q**:
+**Q**: How to register?
 <br>
-**A**:
+**A**: Registeration is performed by Admin
