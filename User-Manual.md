@@ -3,7 +3,8 @@
 As operators in control room that staffed 24/7, there is the shifts problem to solved every week.
 We wish it to be make much easier to be, for the shift planner admin, and either for the workers.
 By saying easier we mean it to be much more accessable, practical, and controllable.
-<br>
+
+
 Feel yourself free to follow our project's progress!
 
 ## How to...??
