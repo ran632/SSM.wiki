@@ -1,7 +1,7 @@
 ### Where To Find Our Code:
 You can reach to are code in the [code page](https://github.com/ran632/SSM). 
 
-### License
+### License:
 
 Copyright (c) 2015, SSM-Shift Submitter
 All rights reserved.
