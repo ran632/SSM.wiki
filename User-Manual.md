@@ -21,4 +21,4 @@ If you encounter a bug please let us know in one of the following ways:
 <br>
 +SSM Email - <ssmshift@gmail.com>
 
-## Bug Report
+## FAQ
