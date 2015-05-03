@@ -29,13 +29,17 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 The views and conclusions contained in the software and documentation are those
 of the authors and should not be interpreted as representing official policies,
 either expressed or implied, of the FreeBSD Project.
+### Libraries & Development process:
+<br> Soon...
 
 ### Compilation:
 <br> Using "Google App Engine" with python.
 
 ### Testing:
+<br>soon..
+
 
 ### Version:
-
+<br>soon..
 ### Bugs:
-soon...
+<br>You can find it on the issues page.
