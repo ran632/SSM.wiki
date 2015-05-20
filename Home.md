@@ -8,6 +8,8 @@ By saying easier we mean it to be much more accessable, practical, and controlla
 
 Feel yourself free to follow our project's progress!
 
+Visit our website - ###[SSM](http://shiftssm.appspot.com)
+
 [![Join the chat at https://gitter.im/ran632/SSM](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/ran632/SSM?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
 ##[Project idea presentation] (https://docs.google.com/presentation/d/10SVjsBSJqLcteaT_UFGRhWnYWgArdbZnHf_9uFjStQY/edit?usp=sharing) <br>
