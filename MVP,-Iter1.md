@@ -15,8 +15,8 @@
 |    7     | Implement 404 error page|
 
 # Goals Progression
-[Iteration 1 Goals - Github Issues]() <br>
-[Iteration 1 Goals - Gissues]()
+[Github Issues](https://github.com/ran632/SSM/issues) <br>
+[Mission Tracking - Huboard](https://huboard.com/ran632/SSM#/milestones)
 
 # Iteration Summary
 ## Before Task Board
