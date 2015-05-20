@@ -2,7 +2,7 @@
 - Site interface design.
 - Provide a user interface to show our customers the site functionality.
 
-# Iter1 Implementation:
+# Iteration 1 Implementation:
 
 | #        |           Title                       | 
 |----------|---------------------------------------|
@@ -14,9 +14,9 @@
 |    6     | Implement Admin page|
 |    7     | Implement 404 error page|
 
-# Iteration Goals Progression
-[Iteration 1 Goals - Github Issues](https://github.com/itai-m/BudgetBuddy/milestones/Iteration%201%20-%20MVP) <br>
-[Iteration 1 Goals - Gissues](http://gissues.com/?repo=itai-m%2FBudgetBuddy)
+# Goals Progression
+[Iteration 1 Goals - Github Issues]() <br>
+[Iteration 1 Goals - Gissues]()
 
 # Iteration Summary
 ## Before Task Board
