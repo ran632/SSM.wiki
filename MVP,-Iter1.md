@@ -14,7 +14,7 @@
 |    6     | Implement Admin page|
 |    7     | Implement 404 error page|
 
-# Goals Progression
+# Goals Status
 [Github Issues](https://github.com/ran632/SSM/issues) <br>
 [Mission Tracking - Huboard](https://huboard.com/ran632/SSM#/milestones)
 
