@@ -2,7 +2,7 @@
 - Site interface design.
 - Provide a user interface to show our customers the site functionality.
 
-# Iteration 1 Implementation:
+# Iteration 1 Implementations:
 
 | #        |           Title                       | 
 |----------|---------------------------------------|
@@ -18,10 +18,11 @@
 [Github Issues](https://github.com/ran632/SSM/issues) <br>
 [Mission Tracking - Huboard](https://huboard.com/ran632/SSM#/milestones)
 
-# Iteration Summary
-## Before Task Board
-[Imgur](http://i.imgur.com/ZeiTYrg.png)
-## After Task Board
-[Imgur](http://i.imgur.com/AJgo7X0.png)
-## Meetings Summary
-[Iteration 1 Summary](https://github.com/itai-m/BudgetBuddy/raw/dev/ProjectPlanningFiles/Iteration1/summary.docx)
+# Team Members For This Iteration
+## Creating and designing pages
+ - Elad David Zada
+ - Shahar Medina
+
+##Inspection and Repairs
+ - Ran Galili
+ - Tal Biton
