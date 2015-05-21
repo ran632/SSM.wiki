@@ -7,8 +7,8 @@
 | #        |           Title                       | 
 |----------|---------------------------------------|
 |    1     | Implement Home page|
-|    2     | Implement SubmissionShift page|
-|    3     | Implement SwitchShift page|
+|    2     | Implement Submission Shift page|
+|    3     | Implement Switch Shift page|
 |    4     | Implement History page|
 |    5     | Implement About page|
 |    6     | Implement Admin page|
@@ -31,3 +31,4 @@
 [SDS Diagrams](https://drive.google.com/file/d/0B9iOC99jKi1cYkZEUG5uX0k3Qjg/view?usp=sharing)
 
 #Customer Review
+The customer satisfied from the user interface and look forward to the continued development.
