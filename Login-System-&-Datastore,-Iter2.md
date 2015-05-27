@@ -16,8 +16,9 @@
 
 # Goals Status
 [Github Issues](https://github.com/ran632/SSM/issues) <br>
+[MileStones]() <br>
 [Mission Tracking - Huboard](https://huboard.com/ran632/SSM#/milestones)
-[MileStones]()
+
 
 # Team Members For This Iteration
 ## Creating and designing pages & Datasotre
