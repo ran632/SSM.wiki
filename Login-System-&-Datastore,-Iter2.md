@@ -1,6 +1,6 @@
 # Goals Iteration 2
-- Implement Registeration Datasore API.
-- Implement Login Page.
+- Login and Registration system
+- Learn About GAE Datastore.
 - Fix site interface.
 
 # Iteration 2 Implementations:
@@ -9,7 +9,9 @@
 |----------|---------------------------------------|
 |    1     | Implement Login page|
 |    2     | Implement Registeration page|
-|    3     | Implement User Datastore|
+|    3     | Creat User Login & Regisration System|
+|    4     | Implement User Datastore|
+|    5     | Implement Shift & Submission Datastore Structure|
 
 
 # Goals Status
@@ -17,7 +19,7 @@
 [Mission Tracking - Huboard](https://huboard.com/ran632/SSM#/milestones)
 
 # Team Members For This Iteration
-## Creating and designing pages & Datasotre API
+## Creating and designing pages & Datasotre
  - Elad David Zada
  - Ran Galili
 
