@@ -1,7 +1,7 @@
 # Goals Iteration 3
-- User submit schedule system.
-- GAE Datastore synchronized.
-- Admin capable edit user profiles.
+- Implementation of the connection between admin to users - Users can send work schedule and admin can see all the submissions.
+- Data Synchronized 
+- Admin can edit user profiles.
 
 # Iteration 2 Implementations:
 
