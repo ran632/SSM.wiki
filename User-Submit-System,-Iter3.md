@@ -1,6 +1,6 @@
 # Goals Iteration 3
 - Implementation of the connection between admin to users - Users can send work schedule and admin can see all the submissions.
-- Data Synchronized 
+- Datasotre Synchronized. 
 - Admin can edit user profiles.
 
 # Iteration 2 Implementations:
