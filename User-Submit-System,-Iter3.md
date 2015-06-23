@@ -3,7 +3,7 @@
 - Datasotre Synchronized. 
 - Admin can edit user profiles.
 
-# Iteration 2 Implementations:
+# Iteration 3 Implementations:
 
 | #        |           Title                       | 
 |----------|---------------------------------------|
