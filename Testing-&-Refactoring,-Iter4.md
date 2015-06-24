@@ -1,30 +1,36 @@
 # Goals Iteration 4
-- Refactoring
-- Testing
-- Features
-- Deploying
+- Adding new features
+- Deploying to GAE
+- Refactoring Code
+- Testing the site
 
-# Implementation Evaluation Plan
+
+# Iteration 4 Implementations
 
 | #        |           Title                       | 
 |----------|---------------------------------------|
-|    1     | Refactor file names to be consistent. |
-|    2     | Testing the overall input validation of the website, testing that different flows always produce the expected outcome. |
-|    3     | Adding the Invite a Friend feature. |
-|    4     | Adding polling to the Announcement box and the Notification section. |
-|    5     | Adding a functionality to disable the announcement box. |
-|    6     | Adding a notification page to display all past notification. |
-|    7     | Adding avatar image and avatar selection page. |
-|    8     | Refactoring the registration page to contain only the minimum required information. |
-|    9     | Reworking the tag functionality |
+|    1     | Adding new reminders showing info about next schedule and switching request (Home page). |
+|    2     | Adding current schedule in addition to the next week schedule(Home page). |
+|    3     | Admin can submit schedule in the behalf of other employee. |
+|    4     | Email notification after submitting schedule. |
+|    5     | New Addition - Switching Shifts system. |
+|    6     | New Addition - History: Schedule history and statistics about individual employees. |
+|    7     | Smart features - Admin system can Identify mistakes when admin scheduling. |
+|    8     | Smart features - Count in real time how many shifts each employee assigned to. |
+|    9     | Refactoring code. |
+|    10    | Testing site in its entirety, including all new additions and features. |
+|    11    | Fix html issues. |
+|    12    | Deploying site. |
 
 # Roles
 
 ### Developing
-
+- Ran Galili
+- Elad david zada
 
 ### Testing
-
+- Tal Biton
+- Shahar Medina
 
 # Iteration Goals Progression
 TODO
