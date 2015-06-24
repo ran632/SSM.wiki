@@ -33,8 +33,6 @@
 - Tal Biton
 - Shahar Medina
 
-# Iteration Goals Progression
-TODO
 
 # Relevant Diagram
 TODO
@@ -43,8 +41,10 @@ TODO
 # Iteration Summary
 
 ## Before Task Board
+[Before](http://i.imgur.com/lqwmz9e.png)
 
 ## After Task Board
+[After]()
 
 ## Meetings Summary
 
