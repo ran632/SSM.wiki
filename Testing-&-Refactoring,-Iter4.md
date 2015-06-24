@@ -23,6 +23,11 @@
 |    11    | Fix html issues. |
 |    12    | Deploying site. |
 
+# Goals Status
+[Milestones](https://github.com/ran632/SSM/milestones) <br>
+[Github Issues](https://github.com/ran632/SSM/issues) <br>
+[Mission Tracking - Huboard](https://huboard.com/ran632/SSM#/milestones)
+
 # Roles
 
 ### Developing
@@ -35,7 +40,7 @@
 
 
 # Relevant Diagram
-TODO
+[Diagrams](https://drive.google.com/file/d/0B9iOC99jKi1cYkZEUG5uX0k3Qjg/view)
 
 
 # Iteration Summary
@@ -47,4 +52,3 @@ TODO
 [After](http://i.imgur.com/rbD61I8.png)
 
 ## Meetings Summary
-
