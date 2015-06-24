@@ -1,5 +1,6 @@
 # Goals Iteration 4
-- Adding new features
+- New Additions
+- New Features
 - Deploying to GAE
 - Refactoring Code
 - Testing the site
