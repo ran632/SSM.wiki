@@ -49,7 +49,7 @@
 [Before](http://i.imgur.com/lqwmz9e.png)
 
 ## After Task Board
-[After](http://i.imgur.com/rbD61I8.png)
+After - There aren't any open issues.
 
 
 # Project Reflection
